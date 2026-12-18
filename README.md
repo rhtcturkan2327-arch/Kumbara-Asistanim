@@ -1,0 +1,2 @@
+# Kumbara-Asistanim
+pythone projesi
